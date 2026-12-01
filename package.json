@@ -49,10 +49,10 @@
     "@astrojs/underscore-redirects": "^1.0.4"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.6",
+    "@biomejs/biome": "^2.6.9",
     "@stagelint/stagelint": "^0.2.2",
     "@types/node": "^20.19.43",
-    "astro": "^7.4.7",
+    "astro": "^7.4.13",
     "tsdown": "^0.23.7",
     "typescript": "^7.0.2",
     "vitest": "^4.1.11"
