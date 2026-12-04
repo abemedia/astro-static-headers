@@ -8,8 +8,8 @@
     "dev": "astro dev"
   },
   "devDependencies": {
-    "@astrojs/vercel": "^11.0.20",
-    "astro": "^7.4.7",
+    "@astrojs/vercel": "^11.0.22",
+    "astro": "^7.4.13",
     "astro-static-headers": "workspace:*"
   }
 }

@@ -8,9 +8,9 @@
     "dev": "astro dev"
   },
   "devDependencies": {
-    "@astrojs/cloudflare": "^14.4.6",
-    "astro": "^7.4.7",
+    "@astrojs/cloudflare": "^14.4.9",
+    "astro": "^7.4.13",
     "astro-static-headers": "workspace:*",
-    "wrangler": "^4.158.0"
+    "wrangler": "^4.169.0"
   }
 }
