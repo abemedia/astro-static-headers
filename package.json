@@ -46,7 +46,7 @@
     "astro": ">=5.0.0"
   },
   "dependencies": {
-    "@astrojs/underscore-redirects": "^1.0.4"
+    "@astrojs/underscore-redirects": "^1.0.5"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.9",
